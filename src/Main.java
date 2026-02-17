@@ -183,6 +183,16 @@ public class Main {
         System.out.println("Hash1: " + m1.hashCode());
         System.out.println("Hash2: " + m2.hashCode());
 
+        HashMap<String, Integer> students19 = new HashMap<>();
+        students19.put("Aida", 85);
+        students19.put("Azat", 55);
+        students19.put("Dana", 60);
+
+        students19.entrySet().removeIf(e -> e.getValue() < 60);
+
+        System.out.println(students19);
+
+
 
 
 
