@@ -78,6 +78,20 @@ public class Main {
         }
         System.out.println("Students with score >= 80: " + count);
 
+        // 11. Find max score
+        int maxScore = 0;
+        String topStudent = "";
+
+        for (Map.Entry<String, Integer> entry : students.entrySet()) {
+            if (entry.getValue() > maxScore) {
+                maxScore = entry.getValue();
+                topStudent = entry.getKey();
+            }
+        }
+
+        System.out.println("Top student: " + topStudent + " with score " + maxScore);
+
+
 
 
 
