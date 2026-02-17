@@ -39,6 +39,11 @@ public class Main {
         students.put("Azat", 92);
         students.put("Dana", 80);
 
+        // 6. getOrDefault
+        System.out.println("Mira score: " + students.getOrDefault("Mira", -1));
+        System.out.println("Aida score: " + students.getOrDefault("Aida", -1));
+
+
 
     }
 }
