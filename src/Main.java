@@ -192,6 +192,23 @@ public class Main {
 
         System.out.println(students19);
 
+        HashMap<String, Integer> s1 = new HashMap<>();
+        s1.put("Aida", 40);
+        s1.put("Azat", 35);
+        s1.put("Dana", 50);
+
+        HashMap<String, Integer> s2 = new HashMap<>();
+        s2.put("Azat", 10);
+        s2.put("Dana", 5);
+        s2.put("Mira", 45);
+
+        for (String key : s2.keySet()) {
+            s1.merge(key, s2.get(key), Integer::sum);
+        }
+
+        System.out.println(s1);
+
+
 
 
 
