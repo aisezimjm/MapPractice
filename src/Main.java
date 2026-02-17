@@ -69,6 +69,16 @@ public class Main {
             System.out.println(entry.getKey() + " = " + entry.getValue());
         }
 
+        // 10. Count scores >= 80
+        int count = 0;
+        for (Integer score : students.values()) {
+            if (score >= 80) {
+                count++;
+            }
+        }
+        System.out.println("Students with score >= 80: " + count);
+
+
 
 
 
