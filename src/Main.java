@@ -53,6 +53,23 @@ public class Main {
         students.replace("Aida", 91);
         System.out.println("After replace: " + students);
 
+        // 9. Iterate
+        System.out.println("Keys:");
+        for (String key : students.keySet()) {
+            System.out.println(key);
+        }
+
+        System.out.println("Values:");
+        for (Integer value : students.values()) {
+            System.out.println(value);
+        }
+
+        System.out.println("Entries:");
+        for (Map.Entry<String, Integer> entry : students.entrySet()) {
+            System.out.println(entry.getKey() + " = " + entry.getValue());
+        }
+
+
 
 
 
