@@ -24,6 +24,11 @@ public class Main {
         Integer oldValue = students.put("Dana", 80);
         System.out.println("Old Dana score: " + oldValue);
         System.out.println("Updated Map: " + students);
+
+        // 4. Remove by Key
+        students.remove("Azat");
+        System.out.println("After removing Azat: " + students);
+
     }
 }
 
