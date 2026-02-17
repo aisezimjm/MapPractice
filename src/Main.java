@@ -142,6 +142,23 @@ public class Main {
             }
         }
 
+        int[] nums16 = {2, 7, 11, 15};
+        int target16 = 9;
+
+        HashMap<Integer, Integer> map16 = new HashMap<>();
+
+        for (int i = 0; i < nums16.length; i++) {
+            int diff = target16 - nums16[i];
+
+            if (map16.containsKey(diff)) {
+                System.out.println("Indices: " + map16.get(diff) + ", " + i);
+                break;
+            }
+
+            map16.put(nums16[i], i);
+        }
+
+
 
 
 
