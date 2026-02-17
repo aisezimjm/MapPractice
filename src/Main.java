@@ -48,6 +48,12 @@ public class Main {
         students.putIfAbsent("Mira", 88);
         System.out.println("After putIfAbsent: " + students);
 
+        // 8. replace
+        students.replace("Aida", 85, 86);
+        students.replace("Aida", 91);
+        System.out.println("After replace: " + students);
+
+
 
 
 
