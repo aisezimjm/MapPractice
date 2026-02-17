@@ -91,9 +91,8 @@ public class Main {
 
         System.out.println("Top student: " + topStudent + " with score " + maxScore);
 
-        import java.util.*;
 
-        public class Task12_WordFrequency {
+        class Task12_WordFrequency {
             public static void main(String[] args) {
 
                 String text = "Java is fun and Java is powerful and fun";
@@ -109,6 +108,29 @@ public class Main {
                 System.out.println(map);
             }
         }
+
+        String str13 = "Mississippi".toLowerCase();
+        HashMap<Character, Integer> map13 = new HashMap<>();
+
+        for (char c : str13.toCharArray()) {
+            map13.put(c, map13.getOrDefault(c, 0) + 1);
+        }
+
+        System.out.println(map13);
+
+        String[] words14 = {"hi", "book", "java", "sun", "loop", "map"};
+        HashMap<Integer, ArrayList<String>> map14 = new HashMap<>();
+
+        for (String word : words14) {
+            int len = word.length();
+            map14.computeIfAbsent(len, k -> new ArrayList<>()).add(word);
+        }
+
+        System.out.println(map14);
+
+
+
+
 
 
 
