@@ -29,6 +29,17 @@ public class Main {
         students.remove("Azat");
         System.out.println("After removing Azat: " + students);
 
+        // 5. isEmpty & clear
+        System.out.println("Is empty before clear: " + students.isEmpty());
+        students.clear();
+        System.out.println("Is empty after clear: " + students.isEmpty());
+
+// reinsert for next tasks
+        students.put("Aida", 85);
+        students.put("Azat", 92);
+        students.put("Dana", 80);
+
+
     }
 }
 
