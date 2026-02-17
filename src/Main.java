@@ -208,6 +208,41 @@ public class Main {
 
         System.out.println(s1);
 
+        HashMap<String, Integer> students21 = new HashMap<>();
+        students21.put("Aida", 90);
+        students21.put("Azat", 90);
+        students21.put("Dana", 80);
+
+        HashMap<Integer, ArrayList<String>> inverted21 = new HashMap<>();
+
+        for (String key : students21.keySet()) {
+            int value = students21.get(key);
+            inverted21.computeIfAbsent(value, k -> new ArrayList<>()).add(key);
+        }
+
+        System.out.println(inverted21);
+
+        String text22 = "java is fun and java is powerful and java";
+        String[] words22 = text22.split(" ");
+
+        HashMap<String, Integer> map22 = new HashMap<>();
+
+        for (String word : words22) {
+            map22.put(word, map22.getOrDefault(word, 0) + 1);
+        }
+
+        ArrayList<Map.Entry<String, Integer>> list22 =
+                new ArrayList<>(map22.entrySet());
+
+        list22.sort((a, b) -> b.getValue() - a.getValue());
+
+        System.out.println("Top 2:");
+        for (int i = 0; i < 2; i++) {
+            System.out.println(list22.get(i));
+        }
+
+
+
 
 
 
