@@ -19,6 +19,11 @@ public class Main {
         }
 
         System.out.println("Mira score: " + students.getOrDefault("Mira", -1));
+
+        // 3. Update Existing Value
+        Integer oldValue = students.put("Dana", 80);
+        System.out.println("Old Dana score: " + oldValue);
+        System.out.println("Updated Map: " + students);
     }
 }
 
