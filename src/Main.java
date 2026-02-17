@@ -171,6 +171,19 @@ public class Main {
             }
         }
 
+        HashMap<String, Integer> m1 = new HashMap<>();
+        m1.put("Aida", 85);
+        m1.put("Azat", 92);
+
+        HashMap<String, Integer> m2 = new HashMap<>();
+        m2.put("Azat", 92);
+        m2.put("Aida", 85);
+
+        System.out.println("Equals: " + m1.equals(m2));
+        System.out.println("Hash1: " + m1.hashCode());
+        System.out.println("Hash2: " + m2.hashCode());
+
+
 
 
 
