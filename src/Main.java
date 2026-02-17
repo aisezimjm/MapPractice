@@ -43,6 +43,12 @@ public class Main {
         System.out.println("Mira score: " + students.getOrDefault("Mira", -1));
         System.out.println("Aida score: " + students.getOrDefault("Aida", -1));
 
+        // 7. putIfAbsent
+        students.putIfAbsent("Aida", 90);
+        students.putIfAbsent("Mira", 88);
+        System.out.println("After putIfAbsent: " + students);
+
+
 
 
     }
