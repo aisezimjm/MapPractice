@@ -1,0 +1,24 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        HashMap<String, Integer> students = new HashMap<>();
+
+        // 1. Put
+        students.put("Aida", 85);
+        students.put("Azat", 92);
+        students.put("Dana", 77);
+
+        System.out.println("Map: " + students);
+        System.out.println("Size: " + students.size());
+
+        // 2. Get & ContainsKey
+        if (students.containsKey("Aida")) {
+            System.out.println("Aida score: " + students.get("Aida"));
+        }
+
+        System.out.println("Mira score: " + students.getOrDefault("Mira", -1));
+    }
+}
+
