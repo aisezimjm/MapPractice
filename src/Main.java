@@ -158,6 +158,20 @@ public class Main {
             map16.put(nums16[i], i);
         }
 
+        String[] fruits17 = {"apple", "banana", "apple", "orange", "banana", "kiwi"};
+        HashMap<String, Integer> map17 = new HashMap<>();
+
+        for (String fruit : fruits17) {
+            map17.put(fruit, map17.getOrDefault(fruit, 0) + 1);
+        }
+
+        for (String key : map17.keySet()) {
+            if (map17.get(key) > 1) {
+                System.out.println("Duplicate: " + key);
+            }
+        }
+
+
 
 
 
