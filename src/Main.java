@@ -128,6 +128,21 @@ public class Main {
 
         System.out.println(map14);
 
+        String str15 = "swiss";
+        HashMap<Character, Integer> map15 = new HashMap<>();
+
+        for (char c : str15.toCharArray()) {
+            map15.put(c, map15.getOrDefault(c, 0) + 1);
+        }
+
+        for (char c : str15.toCharArray()) {
+            if (map15.get(c) == 1) {
+                System.out.println("First non-repeating: " + c);
+                break;
+            }
+        }
+
+
 
 
 
